@@ -1,0 +1,17 @@
+{
+  "name": "ragdoll-soccer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playable browser-based 2.5D physics replica of Roblox Ragdoll Soccer with articulated spring-ragdoll players, AI bots, Web Audio SFX, and GitHub Pages deployment.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
