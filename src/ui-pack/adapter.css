@@ -1,0 +1,257 @@
+/* ==========================================================================
+   RAGDOLL SOCCER — UI Pack Adapter: 04 Cozy Cartoon (Warm Cream Light Theme)
+   Chunky cocoa outlines, warm cream panels, 3D pressable candy buttons.
+   Explicit dark cocoa (#3d291a) text on all light surfaces for crisp contrast.
+   ========================================================================== */
+
+:root {
+  --bg-deep: #fff4da;
+  --panel-bg: #fffbf2;
+  --panel-card: #ffefd1;
+  --border-subtle: #3d291a;
+  --blue-main: #38bdf8;
+  --blue-bright: #5accfc;
+  --blue-dark: #0284c7;
+  --red-main: #fb7185;
+  --red-bright: #fda4af;
+  --red-dark: #be123c;
+  --green-main: #22c55e;
+  --green-dark: #15803d;
+  --gold-main: #fbbf24;
+  --gold-dark: #b45309;
+  --cyan-main: #0ea5e9;
+  --text-main: #3d291a;
+  --text-muted: #705239;
+  --font-display: var(--ui-font-display);
+}
+
+html,
+body,
+#app {
+  background: var(--bg-deep);
+  color: #3d291a;
+}
+
+.hub-overlay {
+  background: rgba(255, 244, 218, 0.88);
+  color: #3d291a;
+}
+
+.hub-header,
+.hub-panel,
+.hero-card,
+.setup-card,
+.guide-card,
+.modal-card,
+.goal-banner-card {
+  background: #fffbf2;
+  color: #3d291a;
+  border: 3px solid #3d291a;
+  border-radius: 18px;
+  box-shadow: 0 6px 0 rgba(61, 41, 26, 0.24), 0 14px 26px rgba(61, 41, 26, 0.14);
+}
+
+.hub-header {
+  background: #ffd97d;
+}
+
+.brand-title,
+.hero-heading,
+.section-title,
+.modal-title,
+.goal-banner-title {
+  color: #3d291a;
+}
+
+.brand-subtitle,
+.hero-desc,
+.field-label,
+.keybind-label,
+.stat-box-label,
+.hud-hints {
+  color: #705239;
+}
+
+.hero-kicker,
+.tag-chip,
+.badge-beta {
+  background: #fef08a;
+  color: #3d291a;
+  border: 2.5px solid #3d291a;
+  border-radius: 999px;
+}
+
+.brand-badge {
+  background: #38bdf8;
+  color: #163042;
+  border: 3px solid #3d291a;
+  border-radius: 14px;
+  box-shadow: 0 4px 0 #0c4a6e;
+}
+
+.stat-box,
+.keybind-row,
+.setup-card,
+.guide-card {
+  background: #ffefd1;
+  color: #3d291a;
+  border: 2.5px solid #3d291a;
+  border-radius: 14px;
+}
+
+.stat-box-val {
+  color: #3d291a;
+}
+
+.arcade-input,
+.arcade-select {
+  background: #ffffff;
+  color: #3d291a;
+  border: 2.5px solid #3d291a;
+  border-radius: 12px;
+}
+
+.arcade-table {
+  color: #3d291a;
+}
+
+.arcade-table th {
+  background: #ffefd1;
+  color: #3d291a;
+  border-bottom: 3px solid #3d291a;
+}
+
+.arcade-table td {
+  color: #3d291a;
+  border-bottom: 2px solid rgba(61, 41, 26, 0.14);
+}
+
+.badge-win {
+  background: #bbf7d0;
+  color: #166534;
+  border: 2px solid #16a34a;
+}
+
+.badge-loss {
+  background: #fecdd3;
+  color: #9f1239;
+  border: 2px solid #e11d48;
+}
+
+/* Chunky 3D pressable candy buttons */
+.btn-arcade,
+.nav-pill,
+.seg-btn,
+.hud-icon-btn,
+.keycap-btn {
+  border: 3px solid #3d291a;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #3d291a;
+  box-shadow: 0 4px 0 #3d291a;
+  transition: transform 110ms ease, box-shadow 110ms ease;
+}
+
+.btn-arcade:hover,
+.nav-pill:hover,
+.seg-btn:hover,
+.hud-icon-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #3d291a;
+}
+
+.btn-arcade:active,
+.nav-pill:active,
+.seg-btn:active,
+.hud-icon-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #3d291a;
+}
+
+.btn-play {
+  background: #22c55e;
+  color: #ffffff;
+  box-shadow: 0 5px 0 #166534;
+}
+
+.btn-play:hover {
+  box-shadow: 0 7px 0 #166534;
+}
+
+.btn-play:active {
+  box-shadow: 0 2px 0 #166534;
+}
+
+.btn-primary,
+.nav-pill.active,
+.seg-btn.active {
+  background: #38bdf8;
+  color: #163042;
+  box-shadow: 0 4px 0 #0c4a6e;
+}
+
+.btn-primary:hover,
+.nav-pill.active:hover,
+.seg-btn.active:hover {
+  box-shadow: 0 6px 0 #0c4a6e;
+}
+
+.btn-secondary {
+  background: #fbbf24;
+  color: #3d291a;
+  box-shadow: 0 4px 0 #92400e;
+}
+
+.btn-danger {
+  background: #fb7185;
+  color: #ffffff;
+  box-shadow: 0 4px 0 #9f1239;
+}
+
+/* Live match HUD floating pills */
+.scorebug,
+.hud-pill-info,
+.stamina-widget {
+  background: #fffbf2;
+  color: #3d291a;
+  border: 3px solid #3d291a;
+  border-radius: 16px;
+  box-shadow: 0 4px 0 rgba(61, 41, 26, 0.28);
+}
+
+.score-label,
+.score-val,
+.clock-time,
+.stamina-header {
+  color: #3d291a;
+}
+
+.score-clock {
+  background: #ffd97d;
+  border: 2.5px solid #3d291a;
+  border-radius: 10px;
+}
+
+.meter-track {
+  background: #ebd3a7;
+  border: 2.5px solid #3d291a;
+  border-radius: 999px;
+}
+
+.stance-chip {
+  background: #fde047;
+  color: #3d291a;
+  border: 2px solid #3d291a;
+  border-radius: 999px;
+}
+
+.touch-btn {
+  background: rgba(255, 251, 242, 0.92);
+  color: #3d291a;
+  border: 3px solid #3d291a;
+  box-shadow: 0 4px 0 rgba(61, 41, 26, 0.35);
+}
+
+.modal-backdrop {
+  background: rgba(61, 41, 26, 0.52);
+}

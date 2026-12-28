@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <rect width="640" height="240" fill="#fff4da"/>
+  <g fill="#f5deb3" opacity="0.7">
+    <circle cx="40" cy="40" r="6"/><circle cx="120" cy="200" r="5"/>
+    <circle cx="590" cy="52" r="8"/><circle cx="540" cy="210" r="6"/>
+    <circle cx="290" cy="22" r="5"/><circle cx="380" cy="215" r="7"/>
+  </g>
+
+  <!-- Chunky Sticker Panel -->
+  <g transform="translate(24,24)">
+    <rect x="0" y="6" width="204" height="110" rx="20" fill="#3d291a" opacity="0.18"/>
+    <rect width="204" height="110" rx="20" fill="#fffbf2" stroke="#3d291a" stroke-width="4"/>
+    <path d="M2 24 C2 10 10 2 24 2 H180 C194 2 202 10 202 24 V34 H2 Z" fill="#ffd97d" stroke="#3d291a" stroke-width="4"/>
+    <text x="102" y="24" text-anchor="middle" fill="#3d291a" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="13">DAILY REWARD</text>
+    <circle cx="62" cy="72" r="20" fill="#fde047" stroke="#3d291a" stroke-width="3.5"/>
+    <text x="62" y="78" text-anchor="middle" fill="#3d291a" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="16">$</text>
+    <text x="132" y="68" text-anchor="middle" fill="#3d291a" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="18">+250</text>
+    <text x="132" y="86" text-anchor="middle" fill="#705239" font-family="Trebuchet MS,sans-serif" font-weight="700" font-size="11">Gold Coins</text>
+  </g>
+
+  <!-- Friendly Star Ribbon Emblem -->
+  <g transform="translate(320,82)">
+    <polygon points="0,-46 13,-14 48,-11 21,11 29,45 0,27 -29,45 -21,11 -48,-11 -13,-14"
+             fill="#fbbf24" stroke="#3d291a" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="-10" cy="-2" r="3.5" fill="#3d291a"/>
+    <circle cx="10" cy="-2" r="3.5" fill="#3d291a"/>
+    <path d="M-9 9 Q0 17 9 9" fill="none" stroke="#3d291a" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="66" text-anchor="middle" fill="#3d291a" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="11">STAR STICKER</text>
+  </g>
+
+  <!-- Pressable Pill Buttons -->
+  <g transform="translate(414,28)">
+    <rect x="0" y="5" width="198" height="36" rx="18" fill="#0c4a6e"/>
+    <rect width="198" height="36" rx="18" fill="#38bdf8" stroke="#3d291a" stroke-width="3.5"/>
+    <text x="99" y="23" text-anchor="middle" fill="#163042" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="14">PLAY NOW!</text>
+
+    <rect x="0" y="55" width="198" height="36" rx="18" fill="#166534"/>
+    <rect x="0" y="50" width="198" height="36" rx="18" fill="#22c55e" stroke="#3d291a" stroke-width="3.5"/>
+    <text x="99" y="73" text-anchor="middle" fill="#ffffff" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="14">CLAIM GIFT</text>
+
+    <path d="M12 108 H186" stroke="#3d291a" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom Strip -->
+  <g transform="translate(24,180)">
+    <rect width="592" height="36" rx="18" fill="#fffbf2" stroke="#3d291a" stroke-width="3.5"/>
+    <circle cx="24" cy="18" r="8" fill="#fb7185" stroke="#3d291a" stroke-width="2.5"/>
+    <text x="42" y="23" fill="#3d291a" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="13">COZY CARTOON UI PACK — PLAYFUL VECTOR SHEET</text>
+    <text x="570" y="23" text-anchor="end" fill="#0284c7" font-family="Trebuchet MS,sans-serif" font-weight="800" font-size="12">v1.0</text>
+  </g>
+</svg>
